@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { PlusCircle, AlertTriangle } from 'lucide-react';
 import api from '../services/api';
 

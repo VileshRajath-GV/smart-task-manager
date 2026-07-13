@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import api from '../services/api';
 import { Calendar, CheckCircle2, ArrowUpCircle, Play, Pause, RotateCcw, Timer } from 'lucide-react';
 
@@ -104,7 +104,7 @@ const TaskCard = ({ task, onTaskCompleted, isFeatured = false }) => {
     try {
       const options = { month: 'short', day: 'numeric', year: 'numeric' };
       return new Date(dateString).toLocaleDateString('en-US', options);
-    } catch (e) {
+    } catch {
       return dateString;
     }
   };

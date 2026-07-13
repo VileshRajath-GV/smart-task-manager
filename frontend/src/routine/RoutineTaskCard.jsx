@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Check, Trash2, Clock } from 'lucide-react';
 import api from '../services/api';
 
@@ -41,7 +41,7 @@ const RoutineTaskCard = ({ task, onTaskCompleted, onTaskDeleted }) => {
       hours = hours % 12;
       hours = hours ? hours : 12;
       return `Completed at ${hours}:${String(minutes).padStart(2, '0')} ${ampm}`;
-    } catch (e) {
+    } catch {
       return `Completed at ${dateTimeStr}`;
     }
   };

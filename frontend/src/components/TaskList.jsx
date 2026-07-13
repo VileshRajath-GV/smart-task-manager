@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import api from '../services/api';
 import TaskCard from './TaskCard';
 import { ListTodo, RefreshCw } from 'lucide-react';
@@ -54,6 +54,7 @@ const TaskList = ({ refreshKey, onRefresh }) => {
 
   useEffect(() => {
     fetchTasks();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [refreshKey]);
 
   const handleTaskCompleted = (id) => {

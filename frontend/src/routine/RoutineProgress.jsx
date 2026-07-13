@@ -1,8 +1,5 @@
-import React from 'react';
-
 const RoutineProgress = ({ stats }) => {
   const {
-    totalPlannedMinutes = 0,
     completedMinutes = 0,
     remainingMinutes = 0,
     freeMinsInDay = 960,
